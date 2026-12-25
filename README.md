@@ -24,6 +24,8 @@ Adı `Beyin` olsun. Masaüstünde durabilir.
 
 Claude uygulamasında **Code** sekmesine girin. Mesaj kutusunun altındaki klasör düğmesine basın, **Open folder** deyin ve `Beyin` klasörünü seçin. Yanında **Local** seçili olsun.
 
+Klasörü ilk açtığınızda Claude **Trust this workspace?** diye sorabilir. "Bu klasöre güveniyor musunuz?" demek. Klasörü az önce siz açtınız, onaylayın.
+
 <img src="gorseller/adim-2.png" alt="Claude uygulamasında Code sekmesi, klasör düğmesi ve Open folder seçeneği" width="100%">
 
 > Görseller çizimdir. Uygulama güncellenince düğmelerin yeri biraz değişebilir.
