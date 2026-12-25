@@ -1,19 +1,42 @@
+<img src="gorseller/kapak.webp" alt="İkinci Beyin: yapay zekanın açıp okuduğu, sizi anlatan notlar" width="100%">
+
 # İkinci Beyin
 
-Yapay zekanın açıp okuduğu, sizi anlatan notlar. Siz bir kere söylersiniz, o not alır. Yeni bir sohbet açtığınızda sizi baştan tanımak zorunda kalmaz.
+Yapay zeka her yeni sohbette sizi baştan tanımak zorunda kalmasın. Siz bir kere söylersiniz, o not alır, sonraki sohbette notu okur.
 
-Notlar kendi bilgisayarınızda, normal bir klasörde durur. Yapay zekayı değiştirseniz de notlar sizde kalır.
+Notlar kendi bilgisayarınızda, normal bir klasörde durur.
 
-## Gerekenler
+**[Kurulum](#kurulum)** · **[Kurulum metni](#kurulum-metni)** · **[Çalışıyor mu?](#çalışıyor-mu)** · **[Başka yapay zekaya bağlamak](#başka-bir-yapay-zekaya-bağlamak)** · **[YouTube kanalım](https://www.youtube.com/@AyiRaporu)**
 
-- Bilgisayar
-- Claude masaüstü uygulaması ve ücretli bir Claude planı
+<img src="gorseller/nasil-calisir.png" alt="Siz kahvenizi şekersiz içtiğinizi söylersiniz, Claude bunu not alır, yeni sohbet notu okuyup şekersiz der" width="100%">
 
 ## Kurulum
 
-1. Bilgisayarınızda boş bir klasör açın. Adı `Beyin` olsun.
-2. Claude uygulamasında **Code** sekmesine girin, çalışma klasörü olarak `Beyin` klasörünü seçin.
-3. Aşağıdaki metni kopyalayın (kutunun sağ üstündeki düğme), Claude'a yapıştırın ve gönderin. Claude dosya yazmak için izin isterse, ne yazacağına bakıp onaylayın.
+**Gerekenler:** bilgisayar, [Claude masaüstü uygulaması](https://claude.com/download) ve ücretli bir Claude planı.
+
+### 1. Boş bir klasör açın
+
+Adı `Beyin` olsun. Masaüstünde durabilir.
+
+<img src="gorseller/adim-1.png" alt="Masaüstünde Beyin adında boş bir klasör" width="100%">
+
+### 2. Claude'da bu klasörü seçin
+
+Claude uygulamasında **Code** sekmesine girin. Mesaj kutusunun altındaki klasör düğmesine basın, **Open folder** deyin ve `Beyin` klasörünü seçin. Yanında **Local** seçili olsun.
+
+<img src="gorseller/adim-2.png" alt="Claude uygulamasında Code sekmesi, klasör düğmesi ve Open folder seçeneği" width="100%">
+
+> Görseller çizimdir. Uygulama güncellenince düğmelerin yeri biraz değişebilir.
+
+### 3. Metni kopyalayıp yapıştırın
+
+Aşağıdaki [kurulum metnini](#kurulum-metni) kopyalayın, Claude'a yapıştırın ve gönderin. GitHub'a üye olmanız gerekmiyor. Claude dosya yazmak için izin isterse, ne yazacağına bakıp onaylayın.
+
+<img src="gorseller/adim-3.png" alt="Kopyala düğmesi metin kutusunun sağ üstünde, metin Claude kutusuna yapıştırılıp gönderiliyor" width="100%">
+
+### Kurulum metni
+
+Kopyala düğmesi kutunun sağ üstünde. Hepsini okumanız gerekmiyor.
 
 ```text
 Bu klasör benim ikinci beynim olacak. Yani beni anlatan, senin de okuyup yazdığın notların durduğu yer. Aşağıdakileri kur. Bana soru sorma, eksik kalan yerleri boş bırak. Ben seninle çalıştıkça sen dolduracaksın.
@@ -52,35 +75,35 @@ Bu klasör benim ikinci beynim olacak. Yani beni anlatan, senin de okuyup yazdı
 Bitince açtığın dosyaları kontrol et. Sonra bana kısaca neleri kurduğunu söyle ve denemem için şu cümleyi yazmamı iste: "Ben kahvemi şekersiz içerim, bunu not al."
 ```
 
+### 4. Gerisini Claude kuruyor
+
+Bitince klasörünüzde bunlar olacak. `CLAUDE.md` ve `AGENTS.md` dosyalarını da görürsünüz. Onlar, yapay zekanın notları her sohbette kendiliğinden okuması için.
+
+<img src="gorseller/klasor.png" alt="Beyin klasörünün içi: Ben-Kimim.md, KURALLAR.md, NOTLAR.md, notlar, projeler, gunluk, arsiv" width="100%">
+
 ## Çalışıyor mu?
 
-1. Claude'a şunu yazın: `Ben kahvemi şekersiz içerim, bunu not al.` `notlar` klasöründe yeni bir dosya görmelisiniz.
+1. Claude'a şunu yazın: `Ben kahvemi şekersiz içerim, bunu not al.`
 2. Yine `Beyin` klasörü seçiliyken **yeni bir sohbet** açın ve sorun: `Ben kahvemi nasıl içerim?`
 3. "Şekersiz" diyorsa beyin çalışıyor.
 
-Yeni sohbet açarken `Beyin` klasörünü seçmeyi unutmayın. Notlar normal sohbete ya da telefona kendiliğinden gelmez.
+<img src="gorseller/deneme.png" alt="İlk sohbette kahve notu alınıyor, yeni sohbette Claude şekersiz diye cevap veriyor" width="100%">
+
+"Bilmiyorum" derse, yeni sohbette `Beyin` klasörünün seçili olduğuna bakın. Notlar normal sohbete ya da telefona kendiliğinden gelmez.
 
 ## Başka bir yapay zekaya bağlamak
 
-ChatGPT, Gemini ya da yeni çıkan bir yapay zeka bilgisayarınızdaki klasörü açabiliyorsa, `Beyin` klasörünü seçip şunu yapıştırın:
+ChatGPT, Gemini ya da yeni çıkan bir yapay zeka bilgisayarınızdaki klasörü açabiliyorsa, `Beyin` klasörünü seçip şu metni yapıştırın:
 
 ```text
 Bu klasör benim ikinci beynim, yani beni anlatan notlar. İşe başlamadan önce KURALLAR.md, Ben-Kimim.md ve NOTLAR.md dosyalarını oku. KURALLAR.md'deki kurallara sen de uy, öğrendiklerini aynı düzende buraya yaz. Bu klasöre yazamıyorsan bana söyle. Bitince beni nasıl tanıdığını üç cümleyle anlat.
 ```
 
-## Klasörde ne var?
-
-| Dosya | Ne işe yarar |
-|---|---|
-| `Ben-Kimim.md` | Sizi anlatır. Başta boştur, Claude doldurur. |
-| `KURALLAR.md` | Yapay zekanın uyacağı kurallar. |
-| `NOTLAR.md` | Bütün notların listesi. |
-| `notlar/` | Tek tek notlar. |
-| `projeler/` | Her proje için bir dosya. |
-| `gunluk/` | Biten işler, her iş tek satır. |
-| `arsiv/` | Artık geçerli olmayan notlar. |
+<img src="gorseller/baska-yapay-zeka.png" alt="Claude, ChatGPT, Gemini ve yeni çıkan bir yapay zeka aynı Beyin klasörüne bağlanıyor" width="100%">
 
 ## Dikkat
 
 - Şifre, kart numarası ve kimlik numarası yazmayın.
-- Klasörün yedeğini alın. GitHub'a koyarsanız repo mutlaka **private** olsun.
+- Klasörün yedeğini alın. GitHub'a koyarsanız repo mutlaka **private** (gizli) olsun, çünkü içinde sizi anlatan notlar var.
+
+Bir yerde takılırsanız videonun altına yazın: **[Ayı Raporu](https://www.youtube.com/@AyiRaporu)**
